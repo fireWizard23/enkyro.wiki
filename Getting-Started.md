@@ -5,7 +5,9 @@ To get started, install it using npm
 npm install enkyro
 ````
 
-## You will need to install express to use this package, as it is an expressjs middleware validator.
+>You will need to install express to use this package, as it is an expressjs middleware validator.
+
+## Code Example
 
 The code below will validate a `username` property on the request body using the `validator` function property.
 ```typescript
